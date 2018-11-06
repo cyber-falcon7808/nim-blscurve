@@ -9,10 +9,9 @@
 
 import unittest
 import nimcrypto/[sysrand, hash, blake2, utils]
-import ../src/milagro_internals
-include ../src/scheme1
+import ../milagro_crypto/[internals, common, scheme1]
 
-suite "BLS381 test suite (private procs)":
+suite "[SCHEME1] BLS381 test suite (private procs)":
   test "Simple infinity signature test":
     var kp = newKeyPair()
     let vk = kp.verkey
